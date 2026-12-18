@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: little-crush-quiz
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: SECRET_KEY
+        generateValue: true
+      - key: VALID_NAME
+        sync: false
+      - key: VALID_BIRTHDAY
+        sync: false

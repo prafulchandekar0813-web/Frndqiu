@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Happy New Year!{% endblock %}
+{% block content %}
+<div class="step-label">A LITTLE NEW YEAR WISH</div>
+<div class="hero-emoji celebration">🎆</div>
+<h1>Happy New Year, {{ name }}!</h1>
+<p class="subtitle">Wishing you a year full of happiness, laughter, lovely surprises and everything your heart is hoping for.</p>
+<div class="answer-reveal">With warm wishes <span>♡</span></div>
+<div class="little-confetti" aria-hidden="true">✦　·　♡　·　✧</div>
+<form method="post" action="{{ url_for('restart') }}"><button class="secondary-button" type="submit">Replay</button></form>
+{% endblock %}
